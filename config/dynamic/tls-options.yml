@@ -1,0 +1,5 @@
+tls:
+  options:
+    force-http1:
+      alpnProtocols:
+        - http/1.1
