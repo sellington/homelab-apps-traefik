@@ -22,7 +22,7 @@ job "traefik" {
       driver = "docker"
 
       config {
-        image = "traefik:v3.0"
+        image = "traefik@sha256:7a4ed730cae1fd3aea7db703c77c5f27cc5550748e492cd963a386f409562568"
         network_mode = "host"
         privileged = true
         volumes = [
